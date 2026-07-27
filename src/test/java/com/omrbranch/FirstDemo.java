@@ -6,5 +6,9 @@ public class FirstDemo {
 		System.out.println("Ramalakshmi A");
 		
 	}
+	
+	public void print() {
+		System.out.println("Java");
+	}
 
 }
