@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Suite">
+  <test thread-count="5" name="Test">
+    <classes>
+      <class name="com.omrbranch.testng.MyCartTestNG"/>
+      <class name="com.omrbranch.testng.ProductSearchPageTestNG"/>
+      <class name="com.omrbranch.testng.ProductListingPageTestNG"/>
+      <class name="com.omrbranch.testng.LoginPageTestNG"/>
+      <class name="com.omrbranch.testng.OrderConfirmationPageTestNG"/>
+    </classes>
+  </test> <!-- Test -->
+</suite> <!-- Suite -->
