@@ -7,8 +7,13 @@ public class FirstDemo {
 		
 	}
 	
+	public void print() {
+		System.out.println("Java");
+	}
+
 	public void printJavaScript() {
 		System.out.println("JAVASCRIPT");
 	}
+	
 
 }
