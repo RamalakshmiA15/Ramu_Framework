@@ -11,4 +11,9 @@ public class FirstDemo {
 		System.out.println("Java");
 	}
 
+	public void printJavaScript() {
+		System.out.println("JAVASCRIPT");
+	}
+	
+
 }
